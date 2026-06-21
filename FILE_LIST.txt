@@ -1,0 +1,18 @@
+Files included in this repository
+
+Root
+- 2_train.py
+- data_multimodal_template.yaml
+- requirements.txt
+- README.md
+- .gitignore
+
+Model YAML
+- yaml/yolo11-dual-ghv2-concat.yaml
+
+Source tree
+- ultralytics/
+
+Note
+- This folder is now organized as a standalone repository.
+- Training results, datasets, reports, and local checkpoints are intentionally excluded.

@@ -1,0 +1,8 @@
+train_rgb: /path/to/white/train/images
+val_rgb: /path/to/white/val/images
+
+train_ir: /path/to/afi/train/images
+val_ir: /path/to/afi/val/images
+
+nc: 2
+names: ['cancer suspected', 'normal']
